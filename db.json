@@ -1,0 +1,62 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "title": "Residential Construction",
+      "description": "Beautiful homes built with quality materials.",
+      "icon": "🏠"
+    },
+    {
+      "id": "2",
+      "title": "Commercial Buildings",
+      "description": "Offices, shops and complexes built on time.",
+      "icon": "🏢"
+    },
+    {
+      "id": "3",
+      "title": "Renovation",
+      "description": "Give your old building a fresh new look.",
+      "icon": "🛠️"
+    },
+    {
+      "id": "4",
+      "title": "Interior Design",
+      "description": "Modern interiors that match your style.",
+      "icon": "🛋️"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "Green Villa",
+      "location": "Coimbatore",
+      "image": "https://picsum.photos/seed/villa/600/400",
+      "description": "A modern 3BHK villa with a garden, solar panels and rainwater harvesting.",
+      "area": "2400 sq.ft",
+      "duration": "10 months",
+      "year": 2025
+    },
+    {
+      "id": "2",
+      "name": "City Tower",
+      "location": "Chennai",
+      "image": "https://picsum.photos/seed/tower/600/400",
+      "description": "A 12-floor commercial tower with parking and modern office spaces.",
+      "area": "60000 sq.ft",
+      "duration": "24 months",
+      "year": 2024
+    },
+    {
+      "id": "3",
+      "name": "Sunrise Apartments",
+      "location": "Madurai",
+      "image": "https://picsum.photos/seed/apartment/600/400",
+      "description": "48 family apartments with a play area, gym and 24x7 security.",
+      "area": "45000 sq.ft",
+      "duration": "18 months",
+      "year": 2025
+    }
+  ],
+  "messages": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
